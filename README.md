@@ -2,6 +2,8 @@
 
 An exploratory, reproducible evaluation of circuit-inspired price dynamics using Spanish-connected intraday electricity transactions. **Market-state conditioning helps modestly; a second-order advantage is not established.** This is not a trading strategy or a validated market-instability detector.
 
+Read the [complete mathematical formulation](MATHEMATICAL_FORMULATION.md): feature construction, first- and second-order equations, state-space solution, illustrative RLC derivation, estimation objectives, chronological splits, prediction intervals and evaluation metrics.
+
 ## Research question and hypothesis
 
 Can second-order dynamics improve 30-minute price-response predictions beyond equally informed first-order and unrestricted models, after conditioning on transaction activity and time to delivery?
