@@ -50,21 +50,21 @@ Every training target ends before calibration begins; every calibration target e
 
 | Circuit symbol | Electrical role | Status in this market model |
 |---|---|---|
-| $V_s$ | Constant applied voltage during the response | Analogue of the frozen price reference; not an observed external shock |
-| $R$ | Resistance; dissipates electrical energy | Contributes to an adjustment/damping coefficient; no measured economic dissipation law |
-| $L$ | Inductance; stores magnetic energy and opposes rapid current change | Contributes to second-order dynamics; no independently measured economic inertia |
-| $C$ | Capacitance; stores electric charge and energy | Provides a state in the analogy; not inferred from cumulative trades or physical storage |
-| $V_C$ | Capacitor voltage, the output | Formal analogue of price; no literal electrical units implied |
+| $`V_s`$ | Constant applied voltage during the response | Analogue of the frozen price reference; not an observed external shock |
+| $`R`$ | Resistance; dissipates electrical energy | Contributes to an adjustment/damping coefficient; no measured economic dissipation law |
+| $`L`$ | Inductance; stores magnetic energy and opposes rapid current change | Contributes to second-order dynamics; no independently measured economic inertia |
+| $`C`$ | Capacitance; stores electric charge and energy | Provides a state in the analogy; not inferred from cumulative trades or physical storage |
+| $`V_C`$ | Capacitor voltage, the output | Formal analogue of price; no literal electrical units implied |
 
 ### 1. Market features
 
-For a fixed delivery contract, let $\tilde p_t$ be the past five-minute price series, $\Delta=1/12$ hour, and $m_t$ the median of twelve trailing values. Then
+For a fixed delivery contract, let $`\tilde{p}_t`$ be the past five-minute price series, $`\Delta=1/12`$ hour, and $`m_t`$ the median of twelve trailing values. Then
 
-$$
-m_t=\operatorname{median}_{j=0,\ldots,11}\tilde p_{t-j\Delta},
-\qquad x_t=\tilde p_t-m_t,
-\qquad v_t=\frac{\tilde p_t-\tilde p_{t-2\Delta}}{2\Delta}.
-$$
+```math
+m_t=\mathrm{median}_{j=0,\ldots,11}\tilde{p}_{t-j\Delta},
+\qquad x_t=\tilde{p}_t-m_t,
+\qquad v_t=\frac{\tilde{p}_t-\tilde{p}_{t-2\Delta}}{2\Delta}.
+```
 
 Each observed price bin is a median of execution-second medians from times strictly before its label. Past gaps may be forward-filled for at most two bins; future targets are never filled. The reference stays fixed during each forecast. Velocity is a backward price estimate used as the model's initial state, not an independently observed economic variable.
 
@@ -72,97 +72,97 @@ Each observed price bin is a median of execution-second medians from times stric
 
 Kirchhoff's voltage equation and the capacitor relation yield
 
-$$
+```math
 V_s=Ri+V_C,\qquad i=C\dot V_C
 \quad\Longrightarrow\quad RC\dot V_C+V_C=V_s.
-$$
+```
 
-For constant $V_s$, let $x=V_C-V_s$. The homogeneous response and empirical forecast are
+For constant $`V_s`$, let $`x=V_C-V_s`$. The homogeneous response and empirical forecast are
 
-$$
+```math
 \dot x=-kx,\qquad k=\frac{1}{RC},\qquad
-\widehat p_{t+h}^{(1)}=m_t+x_t e^{-kh}.
-$$
+\widehat{p}_{t+h}^{(1)}=m_t+x_t e^{-kh}.
+```
 
-The fit estimates $k$, not $R$ and $C$ separately. A rising capacitor-voltage response to a step is distinct from the decaying branch-current response of the same RC circuit.
+The fit estimates $`k`$, not $`R`$ and $`C`$ separately. A rising capacitor-voltage response to a step is distinct from the decaying branch-current response of the same RC circuit.
 
 ### 3. Series-RLC topology: second-order response
 
 For the second illustrated topology,
 
-$$
+```math
 V_s=Ri+L\dot i+V_C,\qquad i=C\dot V_C
 \quad\Longrightarrow\quad LC\ddot V_C+RC\dot V_C+V_C=V_s.
-$$
+```
 
-With constant source and $x=V_C-V_s$:
+With constant source and $`x=V_C-V_s`$:
 
-$$
+```math
 \ddot x+2\zeta\omega\dot x+\omega^2x=0,
 \qquad \omega^2=\frac{1}{LC},\qquad 2\zeta\omega=\frac{R}{L}.
-$$
+```
 
-Here $\omega$ is a natural-frequency parameter in inverse hours and $\zeta$ is dimensionless damping. In the fitted market response,
+Here $`\omega`$ is a natural-frequency parameter in inverse hours and $`\zeta`$ is dimensionless damping. In the fitted market response,
 
-$$
+```math
 A=\begin{bmatrix}0&1\\-\omega^2&-2\zeta\omega\end{bmatrix},
 \qquad
-\widehat p_{t+h}^{(2)}=m_t+\begin{bmatrix}1&0\end{bmatrix}e^{Ah}
+\widehat{p}_{t+h}^{(2)}=m_t+\begin{bmatrix}1&0\end{bmatrix}e^{Ah}
 \begin{bmatrix}x_t\\v_t\end{bmatrix}.
-$$
+```
 
 Its poles are
 
-$$
+```math
 \lambda_\pm=-\zeta\omega\pm\omega\sqrt{\zeta^2-1}.
-$$
+```
 
 | Damping ratio | Mathematical response |
 |---|---|
-| $0<\zeta<1$ | Underdamped, complex poles |
-| $\zeta=1$ | Critically damped, repeated negative pole |
-| $\zeta>1$ | Overdamped, two negative real poles |
+| $`0<\zeta<1`$ | Underdamped, complex poles |
+| $`\zeta=1`$ | Critically damped, repeated negative pole |
+| $`\zeta>1`$ | Overdamped, two negative real poles |
 
 Overdamping excludes sinusoidal natural modes, but does not guarantee monotonicity for every initial velocity. The implemented positive bounds impose stable model poles. They do **not** prove that the actual market is stable.
 
-Only the combinations $LC$ and $R/L$ correspond to the fitted parameters. Any positive choice of $L$, with $C=1/(L\omega^2)$ and $R=2\zeta\omega L$, gives the same equation. No unique economic $(R,L,C)$ is identified. No RL or parallel-RLC topology was fitted in this pilot.
+Only the combinations $`LC`$ and $`R/L`$ correspond to the fitted parameters. Any positive choice of $`L`$, with $`C=1/(L\omega^2)`$ and $`R=2\zeta\omega L`$, gives the same equation. No unique economic $`(R,L,C)`$ is identified. No RL or parallel-RLC topology was fitted in this pilot.
 
 ### 4. Benchmarks and estimation
 
 The persistence and unrestricted benchmarks are
 
-$$
-\widehat p_{t+h}^{\mathrm{persist}}=\tilde p_t,
+```math
+\widehat{p}_{t+h}^{\mathrm{persist}}=\tilde{p}_t,
 \qquad
-\widehat p_{t+h}^{\mathrm{free}}=\tilde p_t+\beta_{x,h}x_t+\beta_{v,h}v_t.
-$$
+\widehat{p}_{t+h}^{\mathrm{free}}=\tilde{p}_t+\beta_{x,h}x_t+\beta_{v,h}v_t.
+```
 
-The unrestricted model uses the same $x_t,v_t$ inputs as second order, with independent coefficients at each horizon. The second-order restriction ties all horizons to one pair $(\zeta,\omega)$.
+The unrestricted model uses the same $`x_t,v_t`$ inputs as second order, with independent coefficients at each horizon. The second-order restriction ties all horizons to one pair $`(\zeta,\omega)`$.
 
-All fitted models minimize multi-horizon squared errors over $\mathcal H=\{0.25,0.5,1\}$ hours:
+All fitted models minimize multi-horizon squared errors over $`\mathcal H=\{0.25,0.5,1\}`$ hours:
 
-$$
+```math
 \widehat\theta=\arg\min_\theta\sum_{i\in\mathcal T}\sum_{h\in\mathcal H}
-\left(\widehat p_{i,h}(\theta)-y_{i,h}\right)^2.
-$$
+\left(\widehat{p}_{i,h}(\theta)-y_{i,h}\right)^2.
+```
 
-The implementation divides residuals by one training-set scale, which does not change this minimizer. Bounds are $0.001\le k\le60$, $0.02\le\zeta\le20$ and $0.05\le\omega\le60$, with time measured in hours. Conditional models fit separately by training-median activity and the fixed three-hour time-to-delivery split.
+The implementation divides residuals by one training-set scale, which does not change this minimizer. Bounds are $`0.001\le k\le60`$, $`0.02\le\zeta\le20`$ and $`0.05\le\omega\le60`$, with time measured in hours. Conditional models fit separately by training-median activity and the fixed three-hour time-to-delivery split.
 
 ### 5. Evaluation and uncertainty
 
 The primary metric averages absolute errors within each evaluation day, then weights days equally:
 
-$$
+```math
 \mathrm{MAE}_{\mathrm{day}}=\frac1{n_D}\sum_D\frac1{N_D}\sum_{i\in\mathcal E_D}
-\left|\widehat p_{i,0.5}-y_{i,0.5}\right|.
-$$
+\left|\widehat{p}_{i,0.5}-y_{i,0.5}\right|.
+```
 
-For each model, residuals on the preceding calibration day are $r_i=y_{i,0.5}-\widehat p_{i,0.5}$. Nominal 80% intervals are
+For each model, residuals on the preceding calibration day are $`r_i=y_{i,0.5}-\widehat{p}_{i,0.5}`$. Nominal 80% intervals are
 
-$$
-I_{i,0.8}=\left[\widehat p_{i,0.5}+Q_{0.1}(r),\;
-\widehat p_{i,0.5}+Q_{0.9}(r)\right].
-$$
+```math
+I_{i,0.8}=\left[\widehat{p}_{i,0.5}+Q_{0.1}(r),\;
+\widehat{p}_{i,0.5}+Q_{0.9}(r)\right].
+```
 
 Residual quantiles are pooled across groups for each conditional model; nominal coverage is not guaranteed. Paired model comparisons use a three-retained-day moving-block bootstrap. See the [complete mathematical formulation](MATHEMATICAL_FORMULATION.md) for event thresholds, exact time partitions, reversal classification, calibration details and equation-to-code mapping.
 
