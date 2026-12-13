@@ -1,0 +1,18 @@
+{
+  "status": "Exploratory reuse of previously inspected data; not a new confirmatory test",
+  "target": "Observed fixed-contract price 30 minutes after origin",
+  "events": "Existing past-only material-move rule; inherited requirement of observed 15/30/60-minute targets",
+  "features": "Past 30-minute count of distinct execution seconds; hours to delivery; existing price/reference/velocity",
+  "activity_definition": "Transaction activity proxy, not bid-ask liquidity or market depth",
+  "regimes": "Time to delivery <=3 hours versus >3; activity <= training median versus > median",
+  "fit": "Six days before calibration day; every 60-minute target strictly before calibration begins",
+  "calibration": "Previous day; every 60-minute target strictly before test-day midnight",
+  "test": "Next execution-clock day, material events only",
+  "interval": "80% asymmetric empirical residual interval from calibration origins; no nominal coverage guarantee",
+  "minimum_regime_fit": 200,
+  "minimum_calibration_origins": 30,
+  "primary": "Equal-day 30-minute MAE; conditional second-order versus conditional unrestricted response",
+  "uncertainty": "Paired moving-block day bootstrap, block length 3, 2000 replicates, seed 20261208",
+  "clock": "Source-naive, no cross-source clock join; DST convention unresolved",
+  "claim_limit": "No structural poles, causal impact, executable trading profits or physical market stability inferred"
+}

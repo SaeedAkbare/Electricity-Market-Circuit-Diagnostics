@@ -1,0 +1,11 @@
+{
+  "verified_prediction_records": 2634,
+  "events_per_model": 439,
+  "model_count": 6,
+  "fit_count": 104,
+  "overdamped_fit_count": 104,
+  "near_bound_fit_count": 102,
+  "min_zeta": 6.731883151976837,
+  "median_zeta": 19.999999998785995,
+  "verdict": "All fitted regime oscillators are overdamped; near-bound parameters limit mechanistic interpretation."
+}

@@ -1,0 +1,2524 @@
+[
+  {
+    "day": "2026-08-08",
+    "activity_threshold": 12.0,
+    "training_n": 2149,
+    "calibration_n": 505,
+    "test_n": 2,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999948,
+        "omega_per_h": 7.247890951248081,
+        "first_order_rate_per_h": 0.1426318253066865,
+        "unrestricted_coefficients": [
+          [
+            -0.13214960292239178,
+            -0.1330646942716436,
+            0.03844478483764719
+          ],
+          [
+            -0.01677606479367515,
+            -0.017468293074625448,
+            -0.0283495375064632
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 528,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999999854,
+        "omega_per_h": 12.61927800297896,
+        "first_order_rate_per_h": 0.2661108936957516,
+        "unrestricted_coefficients": [
+          [
+            -0.13922780958178557,
+            -0.04297739380258457,
+            0.2212598478257305
+          ],
+          [
+            -0.04300751542299648,
+            -0.05293500587456803,
+            -0.08107820229644938
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 658,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 7.139118099297159,
+        "first_order_rate_per_h": 0.08710377984313232,
+        "unrestricted_coefficients": [
+          [
+            -0.00901789730649192,
+            -0.009621339748958315,
+            0.476156548266373
+          ],
+          [
+            -0.03903467655516386,
+            -0.060677213481243275,
+            -0.11487026058465638
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 533,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999999823,
+        "omega_per_h": 7.873638628930449,
+        "first_order_rate_per_h": 0.13230335549251776,
+        "unrestricted_coefficients": [
+          [
+            -0.2850291816281226,
+            -0.20708426052039028,
+            0.30268170274175793
+          ],
+          [
+            -0.008068069983864544,
+            -0.04178371948826226,
+            -0.07098006679196552
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 430,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-09",
+    "activity_threshold": 12.0,
+    "training_n": 2237,
+    "calibration_n": 145,
+    "test_n": 15,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999864656,
+        "omega_per_h": 9.149949628003576,
+        "first_order_rate_per_h": 0.21561747933432981,
+        "unrestricted_coefficients": [
+          [
+            -0.15014154866192053,
+            -0.18408659427592095,
+            -0.17754098633341314
+          ],
+          [
+            -0.008883864400198917,
+            0.005557145174121678,
+            0.022288933666862937
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 500,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999999545,
+        "omega_per_h": 13.378496599905139,
+        "first_order_rate_per_h": 0.29304772929809536,
+        "unrestricted_coefficients": [
+          [
+            -0.11560560726469798,
+            -0.06715970147904972,
+            0.16889804976263048
+          ],
+          [
+            -0.04895062183550087,
+            -0.04380952365464982,
+            -0.07819746470803464
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 726,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999999936,
+        "omega_per_h": 6.947815256433105,
+        "first_order_rate_per_h": 0.1102967337470096,
+        "unrestricted_coefficients": [
+          [
+            0.014816179773598611,
+            -0.048606010647239045,
+            0.16075416925786964
+          ],
+          [
+            -0.036018091649118594,
+            -0.04035293427171113,
+            -0.046440743829690476
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 562,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999989171,
+        "omega_per_h": 10.650231351020743,
+        "first_order_rate_per_h": 0.22781911522940024,
+        "unrestricted_coefficients": [
+          [
+            -0.2794404029242899,
+            -0.18413335510622036,
+            0.16379452891550558
+          ],
+          [
+            -0.013826038928612873,
+            -0.049510044529382305,
+            -0.061922616755131075
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 449,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-10",
+    "activity_threshold": 12.0,
+    "training_n": 2042,
+    "calibration_n": 388,
+    "test_n": 12,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999980396,
+        "omega_per_h": 9.039739930300557,
+        "first_order_rate_per_h": 0.2114656118292343,
+        "unrestricted_coefficients": [
+          [
+            -0.14337418143323602,
+            -0.19249272559212055,
+            -0.15995323409871018
+          ],
+          [
+            -0.009339688515790263,
+            0.004685289285075553,
+            0.01850629537626905
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 432,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 14.914587333521283,
+        "first_order_rate_per_h": 0.3380146859914738,
+        "unrestricted_coefficients": [
+          [
+            -0.17765526479048585,
+            -0.12264412500507894,
+            0.13849069241163448
+          ],
+          [
+            -0.03908421065121189,
+            -0.03748888745415235,
+            -0.07149158613883753
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 670,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.9999999999998,
+        "omega_per_h": 7.1816231901429965,
+        "first_order_rate_per_h": 0.12069379920432549,
+        "unrestricted_coefficients": [
+          [
+            0.0214444576642681,
+            -0.046341506028307035,
+            0.1317735235154169
+          ],
+          [
+            -0.036806368478680955,
+            -0.044029195161207076,
+            -0.043064632959973974
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 505,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999999727,
+        "omega_per_h": 9.886808961803883,
+        "first_order_rate_per_h": 0.20607694086311598,
+        "unrestricted_coefficients": [
+          [
+            -0.2662975804746693,
+            -0.16844437244652374,
+            0.16793936958929268
+          ],
+          [
+            -0.013824689503468941,
+            -0.048013100983071356,
+            -0.061375257216699744
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 435,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-11",
+    "activity_threshold": 12.0,
+    "training_n": 2198,
+    "calibration_n": 356,
+    "test_n": 25,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 5.852952836562603,
+        "first_order_rate_per_h": 0.1198631748804005,
+        "unrestricted_coefficients": [
+          [
+            -0.10160967529569166,
+            -0.1459410479781751,
+            -0.08704417453898379
+          ],
+          [
+            -0.01489865422436571,
+            0.005171875606593166,
+            0.016784937765860545
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 510,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999996746,
+        "omega_per_h": 14.440567215155712,
+        "first_order_rate_per_h": 0.3214956000841263,
+        "unrestricted_coefficients": [
+          [
+            -0.17692361753688565,
+            -0.10204412165334002,
+            0.18778240447414615
+          ],
+          [
+            -0.04584138022693069,
+            -0.04309697320442517,
+            -0.08103631744092979
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 685,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999951,
+        "omega_per_h": 10.604834796076439,
+        "first_order_rate_per_h": 0.23514756900044317,
+        "unrestricted_coefficients": [
+          [
+            0.023216986152889012,
+            -0.0706920962283687,
+            -0.05025836717581448
+          ],
+          [
+            -0.040600423287566495,
+            -0.041481333977782704,
+            -0.02707248753881639
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 549,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999998398,
+        "omega_per_h": 8.684319951936454,
+        "first_order_rate_per_h": 0.1754579956479183,
+        "unrestricted_coefficients": [
+          [
+            -0.2585312409785353,
+            -0.15557455240022333,
+            0.14306152666757452
+          ],
+          [
+            -0.008648180179946114,
+            -0.04098675319378881,
+            -0.04951910614571623
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 454,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-12",
+    "activity_threshold": 12.0,
+    "training_n": 2313,
+    "calibration_n": 341,
+    "test_n": 18,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999813827,
+        "omega_per_h": 8.39233659078446,
+        "first_order_rate_per_h": 0.1972440533098693,
+        "unrestricted_coefficients": [
+          [
+            -0.041288570791869726,
+            -0.156539743942945,
+            -0.249753820953599
+          ],
+          [
+            -0.022539849748394722,
+            0.003891876210370426,
+            0.04261415711182912
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 547,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999640917,
+        "omega_per_h": 15.778668655270652,
+        "first_order_rate_per_h": 0.37395549952709506,
+        "unrestricted_coefficients": [
+          [
+            -0.1887938538453848,
+            -0.09588928141334736,
+            -0.07023522163866112
+          ],
+          [
+            -0.019032895090569237,
+            -0.032669437016079834,
+            -0.04522141176358871
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 715,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999958967692,
+        "omega_per_h": 5.393239359958515,
+        "first_order_rate_per_h": 0.07870338642950536,
+        "unrestricted_coefficients": [
+          [
+            0.05297198388027281,
+            0.005347576900436073,
+            -0.042644259523359006
+          ],
+          [
+            -0.04831919407640552,
+            -0.03424447890607449,
+            0.006402326066801959
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 584,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999998816,
+        "omega_per_h": 13.419622947414776,
+        "first_order_rate_per_h": 0.3154224870871207,
+        "unrestricted_coefficients": [
+          [
+            -0.23027153420013063,
+            -0.10795895728780142,
+            -0.1260214720200865
+          ],
+          [
+            -0.011735267788781145,
+            -0.052920280691278354,
+            -0.00483894617016436
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 467,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-13",
+    "activity_threshold": 12.0,
+    "training_n": 2299,
+    "calibration_n": 252,
+    "test_n": 20,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999997332,
+        "omega_per_h": 3.9157525011038694,
+        "first_order_rate_per_h": 0.04516209130181432,
+        "unrestricted_coefficients": [
+          [
+            0.02918217201712431,
+            -0.015033820868354003,
+            -0.08900648776612986
+          ],
+          [
+            -0.0346930863216051,
+            -0.014459532211068674,
+            0.027323065201036712
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 556,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999933483,
+        "omega_per_h": 18.677706373541664,
+        "first_order_rate_per_h": 0.44904551660983194,
+        "unrestricted_coefficients": [
+          [
+            -0.2877975950220586,
+            -0.1725934534977913,
+            -0.09042552060473596
+          ],
+          [
+            -0.01197189101484952,
+            -0.030855645880516654,
+            -0.03845234402541773
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 737,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999986448525,
+        "omega_per_h": 5.620930025126709,
+        "first_order_rate_per_h": 0.08180516052997493,
+        "unrestricted_coefficients": [
+          [
+            0.06002974979045726,
+            0.04409561263352781,
+            -0.01860287253690662
+          ],
+          [
+            -0.05264960202712988,
+            -0.03991493933921827,
+            -0.005175742839881629
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 545,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999980528,
+        "omega_per_h": 15.146213805995577,
+        "first_order_rate_per_h": 0.35963033554862933,
+        "unrestricted_coefficients": [
+          [
+            -0.2403252401278895,
+            -0.09435493550550432,
+            -0.1449115860280355
+          ],
+          [
+            -0.01662960901805616,
+            -0.05500888382137645,
+            -0.009638258892898372
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 461,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-14",
+    "activity_threshold": 12.0,
+    "training_n": 2009,
+    "calibration_n": 351,
+    "test_n": 18,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 13.26097292515457,
+        "omega_per_h": 9.219984734464559,
+        "first_order_rate_per_h": 0.3312716442810187,
+        "unrestricted_coefficients": [
+          [
+            -0.048439203839452015,
+            -0.12661431757653216,
+            -0.3818244000873848
+          ],
+          [
+            -0.013492847314325975,
+            -0.0027882144357515514,
+            0.03376856543379876
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": false,
+        "training_origins": 497,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999966203,
+        "omega_per_h": 17.847522667200657,
+        "first_order_rate_per_h": 0.4248681772691153,
+        "unrestricted_coefficients": [
+          [
+            -0.14664115176443768,
+            -0.18186781002259075,
+            -0.10582729307214146
+          ],
+          [
+            -0.028909578799321444,
+            -0.03243222207545875,
+            -0.03159109754746333
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 636,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999789782,
+        "omega_per_h": 5.375672339530833,
+        "first_order_rate_per_h": 0.10268566127746612,
+        "unrestricted_coefficients": [
+          [
+            -0.02128108904395845,
+            0.08484932765675074,
+            -0.23207818584729947
+          ],
+          [
+            -0.03276889755125047,
+            -0.033492122644899654,
+            0.04889894725286705
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 457,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999930612,
+        "omega_per_h": 12.849461675113808,
+        "first_order_rate_per_h": 0.29784055460001735,
+        "unrestricted_coefficients": [
+          [
+            -0.157487533495568,
+            -0.053294728506035054,
+            -0.22834367220399587
+          ],
+          [
+            -0.028416996101510404,
+            -0.03756977267356158,
+            0.01660429686613714
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 419,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-15",
+    "activity_threshold": 13.0,
+    "training_n": 1864,
+    "calibration_n": 276,
+    "test_n": 18,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.9999999999999,
+        "omega_per_h": 6.935529184037333,
+        "first_order_rate_per_h": 0.14001201029878768,
+        "unrestricted_coefficients": [
+          [
+            0.022523515565102743,
+            -0.003444939669969029,
+            -0.04667174305219853
+          ],
+          [
+            -0.018219194357108597,
+            -0.02392735936561508,
+            -0.03339498214489772
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 493,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.9999999969135,
+        "omega_per_h": 26.736602997419887,
+        "first_order_rate_per_h": 0.6572474656261444,
+        "unrestricted_coefficients": [
+          [
+            -0.23461230320425788,
+            -0.2644416048522648,
+            -0.3256933709384406
+          ],
+          [
+            -0.013846773081489263,
+            -0.017851761138270153,
+            -0.01711328894017741
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 590,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999998906,
+        "omega_per_h": 11.646352477657313,
+        "first_order_rate_per_h": 0.27753790746255536,
+        "unrestricted_coefficients": [
+          [
+            -0.05845569264933727,
+            0.05307755609026419,
+            -0.4403906382775276
+          ],
+          [
+            -0.045127932942371905,
+            -0.03331942859356879,
+            0.06346872313246492
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 384,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999902776,
+        "omega_per_h": 18.12240288980301,
+        "first_order_rate_per_h": 0.4305347038497103,
+        "unrestricted_coefficients": [
+          [
+            -0.2512487105764365,
+            -0.22133484950623006,
+            -0.11902188245063375
+          ],
+          [
+            -0.0223136772067388,
+            -0.03099051893889017,
+            -0.010715326734805629
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 397,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-16",
+    "activity_threshold": 13.0,
+    "training_n": 2023,
+    "calibration_n": 345,
+    "test_n": 15,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999998,
+        "omega_per_h": 7.397559135958207,
+        "first_order_rate_per_h": 0.15525246287802466,
+        "unrestricted_coefficients": [
+          [
+            0.010206251197250518,
+            0.005151805789743144,
+            -0.07513182711523843
+          ],
+          [
+            -0.014047530772973557,
+            -0.024204322837934236,
+            -0.029517702369596846
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 522,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999981660082,
+        "omega_per_h": 31.744240516871336,
+        "first_order_rate_per_h": 0.7839464243094854,
+        "unrestricted_coefficients": [
+          [
+            -0.26709895378623566,
+            -0.32629793183111144,
+            -0.38711736102113226
+          ],
+          [
+            -0.01696272796621695,
+            -0.01700742732778251,
+            -0.011232070220992858
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 669,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 15.69763115305619,
+        "first_order_rate_per_h": 0.38021408667445367,
+        "unrestricted_coefficients": [
+          [
+            -0.045045987184852664,
+            0.04520467111799368,
+            -0.4988393569877871
+          ],
+          [
+            -0.04246100920000581,
+            -0.03406133642674423,
+            0.044867072168469906
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 425,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999617458,
+        "omega_per_h": 22.610280637386552,
+        "first_order_rate_per_h": 0.5439765824975569,
+        "unrestricted_coefficients": [
+          [
+            -0.28868805720773105,
+            -0.2954425099970252,
+            -0.08742273434381934
+          ],
+          [
+            -0.02431249019732448,
+            -0.031797649102503024,
+            -0.022656068509989663
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 407,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-17",
+    "activity_threshold": 12.0,
+    "training_n": 1977,
+    "calibration_n": 249,
+    "test_n": 21,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 9.788880795769392,
+        "first_order_rate_per_h": 0.22353801502587986,
+        "unrestricted_coefficients": [
+          [
+            -0.10365664979996665,
+            -0.10128049381412754,
+            -0.08656599796019496
+          ],
+          [
+            -0.00398102001946374,
+            -0.018839574378872733,
+            -0.025649631171479115
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 546,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999996242657,
+        "omega_per_h": 29.799698051032124,
+        "first_order_rate_per_h": 0.7333765693311175,
+        "unrestricted_coefficients": [
+          [
+            -0.21128747823283556,
+            -0.24687450211564238,
+            -0.29998826480468416
+          ],
+          [
+            -0.021225127975428117,
+            -0.028908913008090308,
+            -0.03796811886222609
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 618,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999996,
+        "omega_per_h": 9.929297656599092,
+        "first_order_rate_per_h": 0.19497289759499534,
+        "unrestricted_coefficients": [
+          [
+            0.00044488984520632275,
+            0.18463619831530265,
+            -0.12455545986156076
+          ],
+          [
+            -0.07425737165204971,
+            -0.06213379493867892,
+            0.0024679242391137867
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 408,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999993472272,
+        "omega_per_h": 27.420649232791785,
+        "first_order_rate_per_h": 0.6668486311597549,
+        "unrestricted_coefficients": [
+          [
+            -0.3715198526269892,
+            -0.36965613695607946,
+            -0.16636060473355727
+          ],
+          [
+            -0.02080576231254473,
+            -0.017931888764523025,
+            -0.013062690820594254
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 405,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-18",
+    "activity_threshold": 12.0,
+    "training_n": 1874,
+    "calibration_n": 311,
+    "test_n": 33,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 8.623057684393277,
+        "first_order_rate_per_h": 0.18803525393570467,
+        "unrestricted_coefficients": [
+          [
+            -0.13341137381470677,
+            -0.08636730944202475,
+            -0.018510897526864585
+          ],
+          [
+            -0.0018454881399004605,
+            -0.01460656801820469,
+            -0.03558660307806376
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 498,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999989311384,
+        "omega_per_h": 27.150045645946765,
+        "first_order_rate_per_h": 0.6635152404078047,
+        "unrestricted_coefficients": [
+          [
+            -0.19560687204594704,
+            -0.17593713485303122,
+            -0.1870488173649345
+          ],
+          [
+            -0.027920504500679642,
+            -0.04602400368968544,
+            -0.05376297115696569
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 604,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 11.896644997350199,
+        "first_order_rate_per_h": 0.2563948082549192,
+        "unrestricted_coefficients": [
+          [
+            0.012667008430371836,
+            0.10817005236447953,
+            -0.17544419755820312
+          ],
+          [
+            -0.07008373942660667,
+            -0.05885887132691165,
+            0.006642074613638649
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 381,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999916098,
+        "omega_per_h": 19.334280014555773,
+        "first_order_rate_per_h": 0.45828087290651764,
+        "unrestricted_coefficients": [
+          [
+            -0.3752780416722831,
+            -0.33332076495100965,
+            -0.0062789518366178155
+          ],
+          [
+            -0.019184120957201522,
+            -0.013955141193939768,
+            -0.025572181893366897
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 391,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-19",
+    "activity_threshold": 11.0,
+    "training_n": 1869,
+    "calibration_n": 510,
+    "test_n": 12,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999999552,
+        "omega_per_h": 13.190959299084783,
+        "first_order_rate_per_h": 0.3089947187623275,
+        "unrestricted_coefficients": [
+          [
+            -0.18917400290715294,
+            -0.13473716525486296,
+            -0.041187246594084154
+          ],
+          [
+            -0.005546305210150953,
+            -0.03014643280273883,
+            -0.04665953276034415
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 515,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999891022,
+        "omega_per_h": 29.719054556163826,
+        "first_order_rate_per_h": 0.7262399868026141,
+        "unrestricted_coefficients": [
+          [
+            -0.19471818589209647,
+            -0.19431244099673192,
+            -0.20823185841834704
+          ],
+          [
+            -0.0343477987043056,
+            -0.0584779906976239,
+            -0.05891603248684554
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 605,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999998,
+        "omega_per_h": 15.668900589702599,
+        "first_order_rate_per_h": 0.3526307765387967,
+        "unrestricted_coefficients": [
+          [
+            -0.03311400897923309,
+            0.13322568464761297,
+            -0.04965248530157619
+          ],
+          [
+            -0.057001189653112266,
+            -0.06943420126652593,
+            -0.035668655796064715
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 381,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999931918946,
+        "omega_per_h": 19.58163449532799,
+        "first_order_rate_per_h": 0.47326740774080606,
+        "unrestricted_coefficients": [
+          [
+            -0.5663146742581855,
+            -0.41033895283787736,
+            -0.19027101227920962
+          ],
+          [
+            -0.0014553300364825818,
+            -9.034451193146974e-05,
+            0.02598757009399861
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 368,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-20",
+    "activity_threshold": 12.0,
+    "training_n": 2118,
+    "calibration_n": 324,
+    "test_n": 20,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 8.977626660933293,
+        "omega_per_h": 59.99999994204613,
+        "first_order_rate_per_h": 3.3254136290112957,
+        "unrestricted_coefficients": [
+          [
+            -0.41226055673582424,
+            -0.3604184660016061,
+            -0.30421591856427227
+          ],
+          [
+            -0.0717736268457526,
+            -0.08502438500138539,
+            -0.10312973963088422
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 603,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999185669,
+        "omega_per_h": 36.972543575133926,
+        "first_order_rate_per_h": 0.9128869125516742,
+        "unrestricted_coefficients": [
+          [
+            -0.3120725542560128,
+            -0.44566841007014635,
+            -0.42177413509387723
+          ],
+          [
+            -0.004190580447639581,
+            -0.006446250045133033,
+            -0.010884240813695534
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 696,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999947933,
+        "omega_per_h": 8.10095999121182,
+        "first_order_rate_per_h": 0.1083297643284053,
+        "unrestricted_coefficients": [
+          [
+            0.00833370425573146,
+            0.06883197926109369,
+            0.3157928040733042
+          ],
+          [
+            -0.08882400925783952,
+            -0.0627151229562602,
+            -0.05860073509873309
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 411,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999765335808,
+        "omega_per_h": 36.2570748032917,
+        "first_order_rate_per_h": 0.8989718253235714,
+        "unrestricted_coefficients": [
+          [
+            -0.5604676417443452,
+            -0.3628051624805202,
+            -0.4558911436626184
+          ],
+          [
+            0.026394170638316526,
+            -0.023394460687534743,
+            0.01586708358185075
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 408,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-21",
+    "activity_threshold": 12.0,
+    "training_n": 2069,
+    "calibration_n": 376,
+    "test_n": 12,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 6.731883151976837,
+        "omega_per_h": 59.99999999975724,
+        "first_order_rate_per_h": 4.433313181541712,
+        "unrestricted_coefficients": [
+          [
+            -0.48087930278233293,
+            -0.5037117050608778,
+            -0.44742029967735236
+          ],
+          [
+            -0.06529282009991882,
+            -0.0673495846850918,
+            -0.08074125030286855
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 554,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999980220043,
+        "omega_per_h": 45.867970389406906,
+        "first_order_rate_per_h": 1.133446882050682,
+        "unrestricted_coefficients": [
+          [
+            -0.3639668282845532,
+            -0.4769142234299438,
+            -0.436458803108962
+          ],
+          [
+            -0.009592945411007034,
+            -0.008627487613490166,
+            -0.021928547066924046
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 709,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 9.61070418487745,
+        "first_order_rate_per_h": 0.16038183546757068,
+        "unrestricted_coefficients": [
+          [
+            -0.012880119858603017,
+            0.04829782031213188,
+            0.3575798230841768
+          ],
+          [
+            -0.08692350959225466,
+            -0.06459972813447953,
+            -0.07610400687563672
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 401,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999842562016,
+        "omega_per_h": 36.516651368815374,
+        "first_order_rate_per_h": 0.9037282800655674,
+        "unrestricted_coefficients": [
+          [
+            -0.4851438431844383,
+            -0.2989901636471524,
+            -0.40210822899964016
+          ],
+          [
+            0.006971303397481725,
+            -0.03234727594070262,
+            -0.00654511772436638
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 405,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-22",
+    "activity_threshold": 12.0,
+    "training_n": 2169,
+    "calibration_n": 292,
+    "test_n": 11,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 14.820483874313698,
+        "omega_per_h": 59.9999996491456,
+        "first_order_rate_per_h": 2.0190503175083374,
+        "unrestricted_coefficients": [
+          [
+            -0.3660143123600929,
+            -0.4431494207972866,
+            -0.4565666153583926
+          ],
+          [
+            -0.061350997049685246,
+            -0.04327564962327698,
+            -0.04098308825019406
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 591,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999986812412,
+        "omega_per_h": 42.60460702233699,
+        "first_order_rate_per_h": 1.0501848040194066,
+        "unrestricted_coefficients": [
+          [
+            -0.35781923317906295,
+            -0.45320288166375766,
+            -0.38865237337277225
+          ],
+          [
+            -0.011044328419423337,
+            -0.010876295946850616,
+            -0.024525054688667166
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 714,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999974669592,
+        "omega_per_h": 2.3878578686999545,
+        "first_order_rate_per_h": 0.0010000000012034057,
+        "unrestricted_coefficients": [
+          [
+            0.07566327721046275,
+            0.24104544776566256,
+            0.7408976878255736
+          ],
+          [
+            -0.07242561973831059,
+            -0.06089660411996249,
+            -0.07584506209505724
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 433,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999983195956,
+        "omega_per_h": 32.54733259463701,
+        "first_order_rate_per_h": 0.803696790910668,
+        "unrestricted_coefficients": [
+          [
+            -0.4808877023536997,
+            -0.28014139064102644,
+            -0.36788550809023185
+          ],
+          [
+            0.007769643255070302,
+            -0.033552498203951536,
+            -0.002030365079768947
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 431,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-23",
+    "activity_threshold": 11.0,
+    "training_n": 2118,
+    "calibration_n": 303,
+    "test_n": 12,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 18.02839076008366,
+        "omega_per_h": 59.99999993237525,
+        "first_order_rate_per_h": 1.6609890942656793,
+        "unrestricted_coefficients": [
+          [
+            -0.3139059274278991,
+            -0.37568751708292253,
+            -0.4304318178882924
+          ],
+          [
+            -0.06644281516113208,
+            -0.047684863963028915,
+            -0.04019940469493742
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 615,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999720774,
+        "omega_per_h": 40.83590891609155,
+        "first_order_rate_per_h": 1.003450923041513,
+        "unrestricted_coefficients": [
+          [
+            -0.3019301813389437,
+            -0.44494094827063846,
+            -0.38583843295037573
+          ],
+          [
+            -0.013718186274903843,
+            -0.012439071697969074,
+            -0.023297578302910963
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 645,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999992503198705,
+        "omega_per_h": 2.225773632973203,
+        "first_order_rate_per_h": 0.0010000000011464903,
+        "unrestricted_coefficients": [
+          [
+            0.04262780057947709,
+            0.2079725513823706,
+            0.7411513168485233
+          ],
+          [
+            -0.056365265911314896,
+            -0.05420716358632778,
+            -0.08099953739240717
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 442,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999977118335,
+        "omega_per_h": 35.86059077464301,
+        "first_order_rate_per_h": 0.8882750791789437,
+        "unrestricted_coefficients": [
+          [
+            -0.5016711378075225,
+            -0.28590206979691957,
+            -0.4313023766980034
+          ],
+          [
+            0.016320406561803114,
+            -0.040060550735680885,
+            0.003995646227372405
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 416,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-24",
+    "activity_threshold": 11.0,
+    "training_n": 2157,
+    "calibration_n": 254,
+    "test_n": 24,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 18.09242812130171,
+        "omega_per_h": 59.99999992424213,
+        "first_order_rate_per_h": 1.6551068480478623,
+        "unrestricted_coefficients": [
+          [
+            -0.322400977099682,
+            -0.3757166403640974,
+            -0.4241635309589216
+          ],
+          [
+            -0.0643325435750535,
+            -0.0481408735415154,
+            -0.04099475199999772
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 598,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999996441871,
+        "omega_per_h": 40.759570665112456,
+        "first_order_rate_per_h": 1.003556337289055,
+        "unrestricted_coefficients": [
+          [
+            -0.26435513438784436,
+            -0.4424388273336864,
+            -0.42580215715635317
+          ],
+          [
+            -0.013471878363450438,
+            -0.009407934748934395,
+            -0.022941443814150256
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 656,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999998288708,
+        "omega_per_h": 2.3786613147199587,
+        "first_order_rate_per_h": 0.001000000002443927,
+        "unrestricted_coefficients": [
+          [
+            0.027429647715541117,
+            0.20393878483328934,
+            0.7102596131810993
+          ],
+          [
+            -0.05502689519858319,
+            -0.05581968247624705,
+            -0.07712226458631857
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 445,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999842812127,
+        "omega_per_h": 40.538410900725005,
+        "first_order_rate_per_h": 1.0060980682916332,
+        "unrestricted_coefficients": [
+          [
+            -0.5129618496210354,
+            -0.3025678747325434,
+            -0.4894505869204587
+          ],
+          [
+            0.017741965964292616,
+            -0.04002026820518934,
+            0.004312926396825912
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 458,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-25",
+    "activity_threshold": 11.0,
+    "training_n": 2109,
+    "calibration_n": 449,
+    "test_n": 15,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 18.933427222282745,
+        "omega_per_h": 59.999999980950314,
+        "first_order_rate_per_h": 1.5818791724543264,
+        "unrestricted_coefficients": [
+          [
+            -0.282776016414682,
+            -0.33226261491221837,
+            -0.414572029227807
+          ],
+          [
+            -0.07282983286614543,
+            -0.05398496309075565,
+            -0.04344796645577276
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 577,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999918113,
+        "omega_per_h": 35.744681998344916,
+        "first_order_rate_per_h": 0.8775373896834089,
+        "unrestricted_coefficients": [
+          [
+            -0.21688126848339093,
+            -0.38309919801997466,
+            -0.42736723851153297
+          ],
+          [
+            -0.01272427176128009,
+            -0.0052111566700375365,
+            -0.019331224884591956
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 645,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999825830916,
+        "omega_per_h": 2.0062472988588738,
+        "first_order_rate_per_h": 0.0010000000007064644,
+        "unrestricted_coefficients": [
+          [
+            0.04469520299907756,
+            0.1919193492252621,
+            0.6838138479358555
+          ],
+          [
+            -0.06213610343281678,
+            -0.05049924234491065,
+            -0.060292380107825845
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 451,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999997440649,
+        "omega_per_h": 38.50258240598568,
+        "first_order_rate_per_h": 0.9549517122696951,
+        "unrestricted_coefficients": [
+          [
+            -0.4615647001574733,
+            -0.25125111702202013,
+            -0.4452833366172081
+          ],
+          [
+            0.020535787585539304,
+            -0.04995195323501286,
+            -0.012150134647137318
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 436,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-26",
+    "activity_threshold": 10.0,
+    "training_n": 2069,
+    "calibration_n": 277,
+    "test_n": 24,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999999999,
+        "omega_per_h": 3.400943388554347,
+        "first_order_rate_per_h": 0.03706831699281244,
+        "unrestricted_coefficients": [
+          [
+            -0.02041063312358739,
+            -0.14250518018621172,
+            -0.11126557283857708
+          ],
+          [
+            -0.027140647499837765,
+            0.023867098100407918,
+            0.03615669336665266
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 510,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999997391143,
+        "omega_per_h": 32.264366856636485,
+        "first_order_rate_per_h": 0.7880116125856395,
+        "unrestricted_coefficients": [
+          [
+            -0.01841695604913265,
+            -0.24592257684164992,
+            -0.0036802193056264644
+          ],
+          [
+            -0.06799246428657207,
+            -0.0440668745075272,
+            -0.10651174610615242
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 668,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999996255,
+        "omega_per_h": 0.7083639626935554,
+        "first_order_rate_per_h": 0.0010000000001217765,
+        "unrestricted_coefficients": [
+          [
+            -0.11168158443142023,
+            0.02703738687519556,
+            0.4212528661190207
+          ],
+          [
+            0.020571441701610568,
+            0.008858336348426142,
+            0.014965408652860241
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 512,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999995789135,
+        "omega_per_h": 47.111326629002285,
+        "first_order_rate_per_h": 1.163323106977434,
+        "unrestricted_coefficients": [
+          [
+            -0.1621002788928163,
+            -0.22372820275972746,
+            -0.26634224046124577
+          ],
+          [
+            -0.05203561094729756,
+            -0.076073587725377,
+            -0.07975121818887325
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 379,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-27",
+    "activity_threshold": 10.0,
+    "training_n": 2058,
+    "calibration_n": 240,
+    "test_n": 14,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999995538,
+        "omega_per_h": 1.4599408705962302,
+        "first_order_rate_per_h": 0.001000000000000154,
+        "unrestricted_coefficients": [
+          [
+            -0.04505508285618901,
+            -0.1153857076017997,
+            -0.08418377298776046
+          ],
+          [
+            -0.004488962384562364,
+            0.028137966815911814,
+            0.051459335137240624
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 496,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999598958,
+        "omega_per_h": 31.020922353691635,
+        "first_order_rate_per_h": 0.7580958029850767,
+        "unrestricted_coefficients": [
+          [
+            -0.15026638550614257,
+            -0.20442406430366436,
+            -0.1705222824683275
+          ],
+          [
+            -0.039650168665305796,
+            -0.05069247743297101,
+            -0.04869423028010596
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 656,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999999883,
+        "omega_per_h": 0.5342449827875326,
+        "first_order_rate_per_h": 0.0010000000001513397,
+        "unrestricted_coefficients": [
+          [
+            -0.14277435190371512,
+            -0.0019520171171293348,
+            0.33378481681928995
+          ],
+          [
+            0.03558683214072043,
+            0.02291131496901404,
+            0.04273994472334647
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 500,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 6.989709431656366,
+        "omega_per_h": 12.16749858159091,
+        "first_order_rate_per_h": 0.82867784654126,
+        "unrestricted_coefficients": [
+          [
+            -0.44102969968445255,
+            -0.6000894415068566,
+            -0.4851923228311163
+          ],
+          [
+            0.03460356945471242,
+            0.018042431217492588,
+            0.030255624113067463
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": false,
+        "training_origins": 406,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-28",
+    "activity_threshold": 10.0,
+    "training_n": 1914,
+    "calibration_n": 289,
+    "test_n": 8,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999909893,
+        "omega_per_h": 15.709382930185862,
+        "first_order_rate_per_h": 0.3723658714280607,
+        "unrestricted_coefficients": [
+          [
+            -0.19868013325465042,
+            -0.2818880427193198,
+            -0.09267441898330697
+          ],
+          [
+            -0.02112680563221487,
+            -0.01639780452445488,
+            -0.015408570361004497
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 428,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.999999973859868,
+        "omega_per_h": 30.3748054081939,
+        "first_order_rate_per_h": 0.7397004589798517,
+        "unrestricted_coefficients": [
+          [
+            -0.2994092515794316,
+            -0.19712467167570477,
+            -0.07175176543308263
+          ],
+          [
+            -0.03310066824341484,
+            -0.053482706079723136,
+            -0.06097033587813515
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 642,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999997618248543,
+        "omega_per_h": 41.83171141369419,
+        "first_order_rate_per_h": 1.0405167299413425,
+        "unrestricted_coefficients": [
+          [
+            -0.3769378895395512,
+            -0.5464405018069791,
+            -0.45529681971646846
+          ],
+          [
+            -0.012133891076248831,
+            0.005323562063071351,
+            0.005132653165048621
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 432,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99996042781159,
+        "omega_per_h": 55.381720412501444,
+        "first_order_rate_per_h": 1.3802897389947362,
+        "unrestricted_coefficients": [
+          [
+            -0.3959808861063829,
+            -0.6870589569362342,
+            -0.625575665383715
+          ],
+          [
+            0.0063117668843966695,
+            0.025138326438039302,
+            0.0033355657461988063
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 412,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-29",
+    "activity_threshold": 10.0,
+    "training_n": 1968,
+    "calibration_n": 254,
+    "test_n": 7,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999998993175,
+        "omega_per_h": 20.647709045151803,
+        "first_order_rate_per_h": 0.4964520832763609,
+        "unrestricted_coefficients": [
+          [
+            -0.2988838190981802,
+            -0.25639115470260054,
+            -0.06451496297066485
+          ],
+          [
+            -0.024493213721085573,
+            -0.039664212851212674,
+            -0.03312985558740514
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 513,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.09207330441801,
+        "omega_per_h": 59.999999697975554,
+        "first_order_rate_per_h": 1.568372181575961,
+        "unrestricted_coefficients": [
+          [
+            -0.5642516580202208,
+            -0.42473922281162,
+            -0.33959705688280967
+          ],
+          [
+            -0.011330030110405405,
+            -0.03980987722606926,
+            -0.032444066339918705
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 658,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999474905,
+        "omega_per_h": 59.28924144138693,
+        "first_order_rate_per_h": 1.474501583827489,
+        "unrestricted_coefficients": [
+          [
+            -0.4534857117411951,
+            -0.5028983357938313,
+            -0.5192686892915759
+          ],
+          [
+            -0.030441802134489694,
+            -0.007812285513816093,
+            -0.025171296414005624
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 441,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999996892041246,
+        "omega_per_h": 57.850716002313206,
+        "first_order_rate_per_h": 1.4391704198686874,
+        "unrestricted_coefficients": [
+          [
+            -0.23638470112485815,
+            -0.6520058249814293,
+            -0.49838811097881747
+          ],
+          [
+            -0.03467455880310639,
+            0.021886506497088204,
+            -0.03817410273631314
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 356,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-30",
+    "activity_threshold": 11.0,
+    "training_n": 1957,
+    "calibration_n": 109,
+    "test_n": 14,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999866177,
+        "omega_per_h": 20.111541211429525,
+        "first_order_rate_per_h": 0.48295494896645214,
+        "unrestricted_coefficients": [
+          [
+            -0.29617470125160533,
+            -0.2716467259498921,
+            -0.0553314572072605
+          ],
+          [
+            -0.027696971303251484,
+            -0.03687302856131737,
+            -0.03307012947278097
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 492,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 19.99999966871585,
+        "omega_per_h": 57.25394847442442,
+        "first_order_rate_per_h": 1.4157675956415434,
+        "unrestricted_coefficients": [
+          [
+            -0.5675586125066125,
+            -0.3919096544643978,
+            -0.2882810451071693
+          ],
+          [
+            -0.006519886739164789,
+            -0.04155716753597921,
+            -0.03347958986158191
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 683,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999737466705,
+        "omega_per_h": 47.42786715614437,
+        "first_order_rate_per_h": 1.1765092379876025,
+        "unrestricted_coefficients": [
+          [
+            -0.37911017912736666,
+            -0.4489063852856677,
+            -0.42294732824741926
+          ],
+          [
+            -0.03709580326033165,
+            -0.010255346506827714,
+            -0.03368496743638827
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 434,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 15.504374362075486,
+        "omega_per_h": 59.999997364457535,
+        "first_order_rate_per_h": 1.9299761518090655,
+        "unrestricted_coefficients": [
+          [
+            -0.41113811420969,
+            -0.7574592153207329,
+            -0.6932509798581132
+          ],
+          [
+            -0.012901510905936392,
+            0.03957043075686006,
+            -0.02505119557569676
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 348,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-08-31",
+    "activity_threshold": 11.0,
+    "training_n": 1784,
+    "calibration_n": 338,
+    "test_n": 1,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.99999999830291,
+        "omega_per_h": 21.036795873482415,
+        "first_order_rate_per_h": 0.5061642947775085,
+        "unrestricted_coefficients": [
+          [
+            -0.29884413532120613,
+            -0.2935358618273691,
+            -0.05807670631595491
+          ],
+          [
+            -0.028795557315573945,
+            -0.034427028337092665,
+            -0.03205919908102507
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 452,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 16.454957255649944,
+        "omega_per_h": 59.99999977295424,
+        "first_order_rate_per_h": 1.8174393659199721,
+        "unrestricted_coefficients": [
+          [
+            -0.6320177786085958,
+            -0.44316627258749514,
+            -0.31308939815493547
+          ],
+          [
+            -0.005955385373180311,
+            -0.039228939256167335,
+            -0.03606929069329088
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 615,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999991793906,
+        "omega_per_h": 51.035632886905276,
+        "first_order_rate_per_h": 1.266873629982362,
+        "unrestricted_coefficients": [
+          [
+            -0.37865387329370287,
+            -0.46766179931850865,
+            -0.4557942903128281
+          ],
+          [
+            -0.037406230422063626,
+            -0.010611297252851344,
+            -0.031481905676511136
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 403,
+        "training_dates": 6
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 16.085714534443525,
+        "omega_per_h": 59.99975922957181,
+        "first_order_rate_per_h": 1.8601822555797376,
+        "unrestricted_coefficients": [
+          [
+            -0.3283007815481215,
+            -0.7318736070239499,
+            -0.7443674901813031
+          ],
+          [
+            -0.016407833838866674,
+            0.03917620777886329,
+            -0.02889603104774178
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 314,
+        "training_dates": 6
+      }
+    }
+  },
+  {
+    "day": "2026-09-02",
+    "activity_threshold": 11.5,
+    "training_n": 1350,
+    "calibration_n": 987,
+    "test_n": 37,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999032745,
+        "omega_per_h": 21.226532724232225,
+        "first_order_rate_per_h": 0.5104514518131131,
+        "unrestricted_coefficients": [
+          [
+            -0.33441948917117376,
+            -0.17906849030922345,
+            -0.04733508813866551
+          ],
+          [
+            -0.028222120111662922,
+            -0.060505572787295424,
+            -0.042140805365388674
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 351,
+        "training_dates": 6
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 9.98645517072942,
+        "omega_per_h": 59.99999901708475,
+        "first_order_rate_per_h": 2.9826731830216806,
+        "unrestricted_coefficients": [
+          [
+            -0.7089597102280115,
+            -0.5116714962961468,
+            -0.366387096809907
+          ],
+          [
+            -0.013628803225364689,
+            -0.03271826698337732,
+            -0.05146272781113112
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 425,
+        "training_dates": 6
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.99999994481505,
+        "omega_per_h": 48.33161434000382,
+        "first_order_rate_per_h": 1.198903487584044,
+        "unrestricted_coefficients": [
+          [
+            -0.32501945367294005,
+            -0.3571871669942509,
+            -0.5419389417721237
+          ],
+          [
+            -0.04211069299504418,
+            -0.018736294896850778,
+            -0.021246082749170378
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 324,
+        "training_dates": 5
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.999999999999943,
+        "omega_per_h": 55.61963703361461,
+        "first_order_rate_per_h": 1.3792511995262355,
+        "unrestricted_coefficients": [
+          [
+            -0.07721994808512431,
+            -0.4068137771987131,
+            -0.34891127554897144
+          ],
+          [
+            -0.07466296407863754,
+            -0.0036255042354001797,
+            -0.10018362170267597
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 250,
+        "training_dates": 5
+      }
+    }
+  },
+  {
+    "day": "2026-09-03",
+    "activity_threshold": 14.0,
+    "training_n": 2074,
+    "calibration_n": 789,
+    "test_n": 31,
+    "regimes": {
+      "far_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999999137,
+        "omega_per_h": 4.744155287782083,
+        "first_order_rate_per_h": 0.025495140043880777,
+        "unrestricted_coefficients": [
+          [
+            -0.24445847392020464,
+            -0.03636121776901945,
+            0.22072699800186002
+          ],
+          [
+            -0.0025260486785282084,
+            -0.04605770784281334,
+            -0.033330471046804415
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 600,
+        "training_dates": 7
+      },
+      "far_low": {
+        "fallback_global": false,
+        "zeta": 9.207262734559164,
+        "omega_per_h": 59.99999940102205,
+        "first_order_rate_per_h": 3.2342961928613625,
+        "unrestricted_coefficients": [
+          [
+            -0.675818521893261,
+            -0.5862289188116239,
+            -0.4405121707044118
+          ],
+          [
+            -0.01815375748812199,
+            -0.02477061613381732,
+            -0.03505489382449596
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 748,
+        "training_dates": 7
+      },
+      "near_high": {
+        "fallback_global": false,
+        "zeta": 19.999999999999677,
+        "omega_per_h": 4.736365470053972,
+        "first_order_rate_per_h": 0.028677161188896304,
+        "unrestricted_coefficients": [
+          [
+            0.0512889219299067,
+            0.15599043653301545,
+            0.07519799602290013
+          ],
+          [
+            -0.04324218967621737,
+            -0.021284982903977144,
+            -0.04672237977286812
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 416,
+        "training_dates": 5
+      },
+      "near_low": {
+        "fallback_global": false,
+        "zeta": 19.99999999591418,
+        "omega_per_h": 7.864922560800707,
+        "first_order_rate_per_h": 0.013028629363399885,
+        "unrestricted_coefficients": [
+          [
+            -0.2619001827092112,
+            -0.016465269595552823,
+            0.7236275746186512
+          ],
+          [
+            -0.08107945656521019,
+            -0.10471826569568972,
+            -0.16239030548484729
+          ]
+        ],
+        "second_order_success": true,
+        "second_order_near_bound": true,
+        "training_origins": 310,
+        "training_dates": 5
+      }
+    }
+  }
+]
