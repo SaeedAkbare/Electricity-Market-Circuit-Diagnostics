@@ -4,11 +4,40 @@ An exploratory, reproducible evaluation of circuit-inspired price dynamics using
 
 Read the [complete mathematical formulation](MATHEMATICAL_FORMULATION.md): feature construction, first- and second-order equations, state-space solution, illustrative RLC derivation, estimation objectives, chronological splits, prediction intervals and evaluation metrics.
 
-## Research question and hypothesis
+## Research questions, hypotheses and conclusions
 
-Can second-order dynamics improve 30-minute price-response predictions beyond equally informed first-order and unrestricted models, after conditioning on transaction activity and time to delivery?
+### Main research question
 
-Hypothesis: adjustment inertia and damping add predictive value. **The present comparison does not support a clear incremental second-order benefit.**
+**Can a circuit-based representation give an electricity-market analyst useful, testable insight into how prices respond to disturbances—whether responses decay, persist or amplify—and under which market conditions?**
+
+The broader ambition is to understand response mechanisms and inform decisions, not merely to assign circuit names to fitted curves. Answering it requires economically meaningful states, identifiable feedback mechanisms and independent validation.
+
+### Question tested by this pilot
+
+**Does a circuit-inspired second-order response improve 30-minute price predictions beyond simpler first-order and unrestricted linear response models, when all models have access to the same past observations and market-state grouping?**
+
+The grouping uses recent transaction activity and time to delivery. The second-order and unrestricted models use the same price-deviation and velocity inputs; the first-order model uses only price deviation. Price moves are selected from past observations, not identified as exogenous shocks. This is a reduced-form predictive comparison, not a causal intervention or market-stability test.
+
+### Hypotheses and their status
+
+| Hypothesis | Evaluation | Verdict |
+|---|---|---|
+| **H1 — Incremental dynamic value:** second-order damping and inertia improve predictions beyond the conditional first-order and unrestricted benchmarks. | Primary: equal-day 30-minute MAE, with paired block-bootstrap comparisons. | **Not supported in this sample.** No clear second-order advantage over the conditional alternatives. |
+| **H2 — Market-state conditioning:** fitting responses separately by activity and time to delivery improves prediction compared with a global fit. | Compare conditional and global versions within the same model family. | **Exploratory support.** Conditional second-order equal-day MAE is about 1.6% lower than global second-order MAE; this is not evidence that the gain is unique to circuit models. |
+| **H3 — Useful uncertainty estimates:** nominal 80% residual intervals achieve approximately 80% coverage on selected events. | Check observed coverage on later evaluation days. | **Not achieved.** Conditional second-order coverage is 69.7%. |
+| **Broader mechanism hypothesis:** economically grounded circuit elements identify real market damping, amplification and intervention effects. | Requires independently measured disturbances, states and feedback, with a design that permits testing instability. | **Not tested by this pilot.** Stable model dynamics are imposed, and economic R, L and C are not separately identified. |
+
+These are the interpretive hypotheses used to summarize the experiment, not a claim of independent preregistration. The archive had already been inspected; all verdicts are exploratory.
+
+### Conclusions
+
+The chronological replay evaluates **439 selected events across 26 days**. Conditional second-order equal-day MAE is **6.417 EUR/MWh**, versus **6.790** for persistence, **6.405** for conditional first order and **6.435** for conditional unrestricted response. Its 5.5% improvement over persistence does **not** establish superiority over the stronger benchmarks. With event weighting instead of equal-day weighting, the unrestricted model ranks best.
+
+All **104 regime oscillator fits are overdamped**, and **102 approach parameter bounds**. This weakens interpretation of fitted dynamic parameters; it neither proves real-market stability nor rules out oscillations under other conditions. The prediction intervals also understate uncertainty in the evaluated event population.
+
+**What we can claim:** an exploratory empirical evaluation of circuit-inspired response restrictions, including their predictive, identification and calibration limitations. Conditioning on observable market state is promising; additional second-order complexity has not shown clear incremental value.
+
+**What remains open:** the original question about causal market mechanisms, damping versus amplification, useful intervention design and practical analyst decision improvement. We do not claim a novel economic mechanism, a validated instability detector, a trading edge or established superiority over existing methods.
 
 ## Process at a glance
 
