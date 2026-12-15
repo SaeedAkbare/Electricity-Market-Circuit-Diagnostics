@@ -41,22 +41,11 @@ All **104 regime oscillator fits are overdamped**, and **102 approach parameter 
 
 ## Process at a glance
 
-```mermaid
-flowchart TD
- A[Public OMIE transaction archives] --> B[Parse fixed quarter-hour delivery contracts]
- B --> C[Keep timestamped trades with a disclosed Spanish side]
- C --> D[Median price by execution second]
- D --> E[Five-minute price-bin medians]
- E --> F[Past-only price deviation, velocity and material-move selection]
- C --> G[Distinct execution seconds over prior 30 minutes]
- G --> H[Activity and time-to-delivery groups]
- F --> I[Chronological model fitting]
- H --> I
- I --> J[Next-day residual calibration]
- J --> K[Following-day evaluation]
- K --> L[Error, reversal accuracy and interval coverage]
- L --> M[Compare circuit restrictions with simple benchmarks]
-```
+![Process overview: OMIE archives, observation filtering, price and activity features, chronological model fitting, calibration, evaluation and benchmark comparison](docs/process-overview.png)
+
+**Process:** acquire transactions → select fixed delivery contracts → build past-only price and activity features → fit competing models → calibrate intervals on the following day → evaluate on the next day → compare errors and coverage.
+
+[Open the full-size process diagram](docs/process-overview.png) · [Scalable SVG](docs/process-overview.svg). Regenerate with `python build_process_diagram.py`.
 
 Activity is a transaction-count proxy, **not order-book liquidity**. The forecast target is a future five-minute transaction-price-bin median, not an executable quote.
 
