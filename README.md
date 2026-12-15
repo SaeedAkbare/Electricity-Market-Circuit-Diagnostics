@@ -2,6 +2,12 @@
 
 An exploratory, reproducible evaluation of circuit-inspired price dynamics using Spanish-connected intraday electricity transactions. **Market-state conditioning helps modestly; a second-order advantage is not established.** This is not a trading strategy or a validated market-instability detector.
 
+![Error and interval coverage](results/conditional_response_2026_12_08/results.png)
+
+**Main result:** Across 439 events and 26 evaluation days, the conditional second-order model reduces equal-day forecast error by 5.5% versus persistence, but does not clearly outperform the simpler conditional alternatives. Its nominal 80% intervals cover only 69.7% of outcomes. These are exploratory results on previously inspected data.
+
+[See detailed results and limitations](#results).
+
 Read the [complete mathematical formulation](MATHEMATICAL_FORMULATION.md): feature construction, first- and second-order equations, state-space solution, illustrative RLC derivation, estimation objectives, chronological splits, prediction intervals and evaluation metrics.
 
 ## Research questions, hypotheses and conclusions
@@ -208,8 +214,6 @@ flowchart LR
 This is a reduced-form oscillator analogy. R, L and C are not separately measured or identified. Positive bounded damping is imposed; these fits cannot establish whether the actual market is stable.
 
 ## Results
-
-![Error and interval coverage](results/conditional_response_2026_12_08/results.png)
 
 439 selected events across 26 evaluation days, August 8–September 3, 2026. Data had been inspected previously: this is **exploratory historical replay**, not independent confirmation.
 
