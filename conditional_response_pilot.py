@@ -7,7 +7,6 @@ import pandas as pd
 import response_validation as rv
 
 OUT=rv.ROOT/'results/conditional_response_2026_12_08'
-OUT.mkdir(parents=True,exist_ok=True)
 PROTOCOL={
  'status':'Exploratory reuse of previously inspected data; not a new confirmatory test',
  'target':'Observed fixed-contract price 30 minutes after origin',
@@ -25,7 +24,6 @@ PROTOCOL={
  'uncertainty':'Paired moving-block day bootstrap, block length 3, 2000 replicates, seed 20261208',
  'clock':'Source-naive, no cross-source clock join; DST convention unresolved',
  'claim_limit':'No structural poles, causal impact, executable trading profits or physical market stability inferred'}
-(OUT/'protocol.json').write_text(json.dumps(PROTOCOL,indent=2))
 
 
 def activity_panel(raw):
@@ -48,6 +46,8 @@ def regimes(f,threshold):
 
 
 def run():
+    OUT.mkdir(parents=True,exist_ok=True)
+    (OUT/'protocol.json').write_text(json.dumps(PROTOCOL,indent=2))
     parts=[]
     for month in ['202608','202609']:
         f=rv.panel(month).merge(activity_panel(rv.raw_prices(month)),on=['contract','origin'],how='left',validate='one_to_one')
